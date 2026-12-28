@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { CiMenuFries } from "react-icons/ci";
+import { CiMenuBurger } from "react-icons/ci";
 import { useState } from "react";
 
 function Header() {
@@ -24,7 +24,7 @@ function Header() {
                 </ul>
 
                 {/* Mobile Icon */}
-                <CiMenuFries
+                <CiMenuBurger
                     className="md:hidden text-4xl cursor-pointer hover:text-blue-400 transition"
                     onClick={() => SetMenu(!Menu)}
                 />
